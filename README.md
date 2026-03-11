@@ -39,6 +39,8 @@ Then, I deployed Microsoft Sentinel and linked it to a Log Analytics workspace. 
 
 After that, I installed the Azure Monitor Agent on the VM and created data connectors so event logs from the VM would flow into Sentinel.
 
+<img width="2282" height="781" alt="image" src="https://github.com/user-attachments/assets/e32ec818-0f58-4833-b37f-849626c0c24a" />
+
 I defined data collection rules to filter and collect relevant Windows security events, such as successful remote logins, and validated them by signing into the VM and checking that alerts were generated.
 
 Throughout the process, I documented configuration steps, event rule settings, and validation results so I could repeat or troubleshoot the setup later.
@@ -65,6 +67,7 @@ By the end of the project, I had a functioning cloud‑based SIEM lab with event
 - Integrate additional VMs and operating systems.
 
 - Build playbooks for automated response.
+
 
 
 
